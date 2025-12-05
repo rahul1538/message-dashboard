@@ -3,7 +3,7 @@ import axios from "axios";
 
 const API_BASE =
   process.env.REACT_APP_API_URL?.replace(/\/$/, "") ||
-  "http://localhost:5000/api/messages";
+  "https://message-dashboard-vju3.onrender.com/api/messages";
 
 const api = axios.create({
   baseURL: API_BASE,
